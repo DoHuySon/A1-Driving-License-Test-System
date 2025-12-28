@@ -1,0 +1,48 @@
+﻿<Window x:Class="ExamProject.Addquestion"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ExamProject"
+        mc:Ignorable="d"
+        Title="Addquestion" Height="600" Width="800">
+    <Grid>
+        <StackPanel>
+            <WrapPanel>
+                <Label Name="chonde" FontSize="25" FontWeight="Bold" Margin="301,20,0,0">THÊM CÂU HỎI</Label>
+                <Button x:Name="menu" Height="30" Margin="168,19,0,0" Click="menu_Click">Quay về trang chủ</Button>
+            </WrapPanel>
+            <Label FontSize="15" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,10,0,0">Chọn đề bạn muốn thêm câu hỏi</Label>
+            <WrapPanel x:Name="ButtonPanel" HorizontalAlignment="Center"></WrapPanel>
+            <WrapPanel HorizontalAlignment="Center">
+                <TextBlock Text="Bộ đề: "></TextBlock>
+                <TextBlock x:Name="idquizset"></TextBlock>
+            </WrapPanel>
+            <WrapPanel Margin="0,28,0,0">
+                <TextBlock Margin="45,0,0,0" Text="Nhập câu hỏi:   "></TextBlock>
+                <TextBox x:Name="txtquestion" Width="554" Margin="34,0,0,0"/>
+            </WrapPanel>
+            <WrapPanel Margin="0,16,0,0">
+                <TextBlock Margin="45,0,0,0" Text="Đáp án câu hỏi:   "></TextBlock>
+                <TextBox x:Name="txtanswercorrect" Width="554" Margin="24,0,0,0"/>
+            </WrapPanel>
+            <WrapPanel Margin="61,31,0,0">
+                <TextBlock Text="Lựa chọn 1: "></TextBlock>
+                <TextBox x:Name="answerA" Width="600" Margin="28,0,0,0"></TextBox>
+            </WrapPanel>
+            <WrapPanel Margin="61,15,0,0">
+                <TextBlock Text="Lựa chọn 2: "></TextBlock>
+                <TextBox x:Name="answerB" Width="600" Margin="28,0,0,0"></TextBox>
+            </WrapPanel>
+            <WrapPanel Margin="61,15,0,0">
+                <TextBlock Text="Lựa chọn 3: "></TextBlock>
+                <TextBox x:Name="answerC" Width="600" Margin="28,0,0,0"></TextBox>
+            </WrapPanel>
+            <WrapPanel Margin="61,15,0,0">
+                <TextBlock Text="Lựa chọn 4: "></TextBlock>
+                <TextBox x:Name="answerD" Width="600" Margin="28,0,0,0"></TextBox>
+            </WrapPanel>
+            <Button x:Name="add" Width="100" Margin="0,15,0,0" Click="add_Click">Thêm câu hỏi</Button>
+        </StackPanel>
+    </Grid>
+</Window>
